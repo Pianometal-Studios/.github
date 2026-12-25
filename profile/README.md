@@ -1,83 +1,64 @@
+<!-- Written by the Pianometal Studios website (src/data/homepage.ts in OfficialWebsite). Edits made here are replaced. -->
 
-<p align="center">
-<img width="512" alt="Pianometal Studios" src="https://github.com/user-attachments/assets/636400c7-6dc4-4958-91d0-f8d09eabb0b0" />
+<p><a href="https://www.pianometalstudios.com"><picture><source media="(max-width: 600px)" srcset="https://www.pianometalstudios.com/github/banner-phone.png" width="326"><img src="https://www.pianometalstudios.com/github/banner.png" width="846" alt="Pianometal Studios: We make apps that shred"></picture></a></p>
+
+<p>
+<a href="https://www.pianometalstudios.com"><img src="https://www.pianometalstudios.com/github/key-website.png" width="205" alt="Website"></a>
+<a href="https://apps.apple.com/us/developer/pianometal-studios/id1773657028"><img src="https://www.pianometalstudios.com/github/key-app-store.png" width="205" alt="App Store"></a>
+<a href="https://www.pianometalstudios.com/news"><img src="https://www.pianometalstudios.com/github/key-news.png" width="205" alt="News"></a>
+<a href="https://www.pianometalstudios.com/contact"><img src="https://www.pianometalstudios.com/github/key-support.png" width="205" alt="Support"></a>
 </p>
 
-<h3 align="center">We make apps that shred. 🤘</h3>
+Pianometal Studios makes ad-free game guides and apps for Apple platforms.
 
-<p align="center">
-  <a href="https://pianometalstudios.com">
-    <img src="https://img.shields.io/badge/pianometalstudios.com-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Website"/>
-  </a>
-  <br>
-  <a href="mailto:support@pianometalstudios.com">
-    <img src="https://img.shields.io/badge/support%40pianometalstudios.com-1a1a1a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+## Our apps
+
+<p><a href="https://www.pianometalstudios.com/apps/dark-souls-iii"><picture><source media="(max-width: 600px)" srcset="https://www.pianometalstudios.com/github/app-dark-souls-iii-phone.webp" width="326"><img src="https://www.pianometalstudios.com/github/app-dark-souls-iii.webp" width="846" alt="Game Guide for Dark Souls III, for iPhone, iPad, and Mac"></picture></a></p>
+
+<p>
+<a href="https://apps.apple.com/app/id1563080579"><img src="https://www.pianometalstudios.com/github/badge-app-store.webp" height="40" alt="Download on the App Store"></a>
+<a href="https://apps.apple.com/app/id1563080579?platform=mac"><img src="https://www.pianometalstudios.com/github/badge-mac-app-store.webp" height="40" alt="Download on the Mac App Store"></a>
+</p>
+
+**Game Guide for Dark Souls III:** Interactive and adaptive game guide and playthrough tracker. See [the app's page](https://www.pianometalstudios.com/apps/dark-souls-iii) or [get support](https://www.pianometalstudios.com/apps/dark-souls-iii/support).
+
+## Open source
+
+### [SwiftyLoadLetter](https://github.com/Pianometal-Studios/SwiftyLoadLetter)
+
+The Swift package every Pianometal app is built on: protocols for naming and showing data, loading and connection states, and SwiftUI helpers. Free to use in your own apps.
+
+```swift
+.package(url: "https://github.com/Pianometal-Studios/SwiftyLoadLetter", from: "3.0.0")
+```
+
+<sub>Version 3.0.0, released December 14, 2026 · Apache 2.0 license · <a href="https://swiftpackageindex.com/Pianometal-Studios/SwiftyLoadLetter">Swift Package Index</a></sub>
+
+## Latest from the studio
+
+<p>
+<a href="https://bsky.app/profile/pianometalstudios.bsky.social/post/3n4icmhnbbs2n"><img src="https://www.pianometalstudios.com/github/news-1.webp" width="413" alt="Dec 12, 2026: Did you miss the plunge on your first try? Download Game Guide for Dark Souls III on the App Store! #darksouls3 #bosses #gameguide #gaming #tipsandtricks #guide Watch on Bluesky"></a>
+<a href="https://www.youtube.com/shorts/S4LXZuQfYSA"><img src="https://www.pianometalstudios.com/github/news-2.webp" width="413" alt="Dec 12, 2026: What is being sacrificed on this road? Watch on YouTube"></a>
+</p>
+
+[More on the News page](https://www.pianometalstudios.com/news)
+
+## Follow the studio
+
+<p>
+<a href="https://bsky.app/profile/pianometalstudios.bsky.social"><img src="https://www.pianometalstudios.com/github/social-bluesky.webp" width="28" alt=""> Bluesky</a> &nbsp;
+<a href="https://www.facebook.com/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-facebook.webp" width="28" alt=""> Facebook</a> &nbsp;
+<a href="https://www.instagram.com/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-instagram.webp" width="28" alt=""> Instagram</a> &nbsp;
+<a href="https://www.tiktok.com/@pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-tiktok.webp" width="28" alt=""> TikTok</a> &nbsp;
+<a href="https://www.threads.net/@pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-threads.webp" width="28" alt=""> Threads</a> &nbsp;
+<a href="https://twitch.tv/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-twitch.webp" width="28" alt=""> Twitch</a> &nbsp;
+<a href="https://www.youtube.com/@PianometalStudios"><img src="https://www.pianometalstudios.com/github/social-youtube.webp" width="28" alt=""> YouTube</a>
 </p>
 
 ---
 
-### 📣 Social Media
+<sub>© 2026 Pianometal Studios, LLC</sub>
 
-<p align="center">
-  <a href="https://instagram.com/pianometalstudios">
-    <img src="https://img.shields.io/badge/Instagram-@pianometalstudios-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <br>
-  <a href="https://www.youtube.com/@PianometalStudios">
-    <img src="https://img.shields.io/badge/YouTube-@PianometalStudios-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-  <br>
-  <a href="https://bsky.app/profile/pianometalstudios.bsky.social">
-    <img src="https://img.shields.io/badge/Bluesky-@pianometalstudios-0085FF?style=for-the-badge&logo=bluesky&logoColor=white"/>
-  </a>
-  <br>
-  <a href="https://www.tiktok.com/@pianometalstudios">
-    <img src="https://img.shields.io/badge/TikTok-@pianometalstudios-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
-  </a>
-  <br>
-  <a href="https://www.facebook.com/pianometalstudios">
-    <img src="https://img.shields.io/badge/Facebook-pianometalstudios-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <br>
-  <a href="https://www.threads.net/@pianometalstudios">
-    <img src="https://img.shields.io/badge/Threads-@pianometalstudios-000000?style=for-the-badge&logo=threads&logoColor=white"/>
-  </a>
-  <br>
-  <a href="https://twitch.tv/pianometalstudios">
-    <img src="https://img.shields.io/badge/Twitch-pianometalstudios-9146FF?style=for-the-badge&logo=twitch&logoColor=white"/>
-  </a>
-</p>
+<sub>Game Guide for Dark Souls III. This is an unofficial app and is not affiliated with FROMSOFT or Bandai Namco Entertainment in any way.</sub>
 
----
-
-### 🍎 Apple App Store
-
-<p align="center">
-  <a href="https://apps.apple.com/us/developer/pianometal-studios/id1773657028">
-    <img src="https://img.shields.io/badge/Pianometal%20Studios-Developer%20Profile-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Developer Profile"/>
-  </a>
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="480">
-      <a href="https://apps.apple.com/us/app/game-guide-for-dark-souls-iii/id1563080579">
-        <img src="https://img.shields.io/badge/Game%20Guide%20for%20Dark%20Souls%20III-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Download on App Store"/>
-      </a>
-      <br/><br/>
-      <strong>🔥 Game Guide for Dark Souls III</strong><br/>
-      <sub>The #1 Dark Souls III guide on the App Store</sub><br/><br/>
-      <sub>
-        📱 iPhone · iPad - 🖥️ Mac - 👓 Vision Pro<br/>
-        ⭐ 4.8 &nbsp;·&nbsp; Free &nbsp;·&nbsp; Ad-free
-      </sub>
-    </td>
-  </tr>
-</table>
-
----
-
-<p align="center">
-  <sub>© 2026 Pianometal Studios LLC · All Rights Reserved</sub>
-</p>
+<sub><a href="https://www.pianometalstudios.com/privacy-policy">Privacy policy</a> · <a href="https://www.pianometalstudios.com/terms-of-use">Terms of use</a> · <a href="https://www.pianometalstudios.com/.well-known/security.txt">Report a security issue</a></sub>

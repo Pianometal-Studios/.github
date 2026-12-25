@@ -46,13 +46,13 @@ The Swift package every Pianometal app is built on: protocols for naming and sho
 ## Follow the studio
 
 <p>
-<a href="https://bsky.app/profile/pianometalstudios.bsky.social"><img src="https://www.pianometalstudios.com/github/social-bluesky.webp" width="28" alt=""> Bluesky</a> &nbsp;
-<a href="https://www.facebook.com/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-facebook.webp" width="28" alt=""> Facebook</a> &nbsp;
-<a href="https://www.instagram.com/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-instagram.webp" width="28" alt=""> Instagram</a> &nbsp;
-<a href="https://www.tiktok.com/@pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-tiktok.webp" width="28" alt=""> TikTok</a> &nbsp;
-<a href="https://www.threads.net/@pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-threads.webp" width="28" alt=""> Threads</a> &nbsp;
-<a href="https://twitch.tv/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-twitch.webp" width="28" alt=""> Twitch</a> &nbsp;
-<a href="https://www.youtube.com/@PianometalStudios"><img src="https://www.pianometalstudios.com/github/social-youtube.webp" width="28" alt=""> YouTube</a>
+<a href="https://bsky.app/profile/pianometalstudios.bsky.social"><img src="https://www.pianometalstudios.com/github/social-bluesky.webp" width="28" alt="Bluesky"></a> &nbsp;
+<a href="https://www.facebook.com/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-facebook.webp" width="28" alt="Facebook"></a> &nbsp;
+<a href="https://www.instagram.com/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-instagram.webp" width="28" alt="Instagram"></a> &nbsp;
+<a href="https://www.tiktok.com/@pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-tiktok.webp" width="28" alt="TikTok"></a> &nbsp;
+<a href="https://www.threads.net/@pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-threads.webp" width="28" alt="Threads"></a> &nbsp;
+<a href="https://twitch.tv/pianometalstudios"><img src="https://www.pianometalstudios.com/github/social-twitch.webp" width="28" alt="Twitch"></a> &nbsp;
+<a href="https://www.youtube.com/@PianometalStudios"><img src="https://www.pianometalstudios.com/github/social-youtube.webp" width="28" alt="YouTube"></a>
 </p>
 
 ---

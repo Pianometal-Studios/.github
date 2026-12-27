@@ -37,8 +37,8 @@ The Swift package every Pianometal app is built on: protocols for naming and sho
 ## Latest from the studio
 
 <p>
-<a href="https://bsky.app/profile/pianometalstudios.bsky.social/post/3n4icmhnbbs2n"><img src="https://www.pianometalstudios.com/github/news-1.webp" width="413" alt="Dec 12, 2026: Did you miss the plunge on your first try? Download Game Guide for Dark Souls III on the App Store! #darksouls3 #bosses #gameguide #gaming #tipsandtricks #guide Watch on Bluesky"></a>
-<a href="https://www.youtube.com/shorts/S4LXZuQfYSA"><img src="https://www.pianometalstudios.com/github/news-2.webp" width="413" alt="Dec 12, 2026: What is being sacrificed on this road? Watch on YouTube"></a>
+<a href="https://bsky.app/profile/pianometalstudios.bsky.social/post/3n5m6p2v2k22l"><img src="https://www.pianometalstudios.com/github/news-1.webp" width="413" alt="Dec 26, 2026: Did you fight Halflight or an actual player? Download Game Guide for Dark Souls III on the App Store! #darksouls3 #bosses #gameguide #gaming #tipsandtricks #guide Watch on Bluesky"></a>
+<a href="https://www.youtube.com/shorts/X5HWh6yqHIg"><img src="https://www.pianometalstudios.com/github/news-2.webp" width="413" alt="Dec 26, 2026: What's inside the Cathedral of the Deep? Watch on YouTube"></a>
 </p>
 
 [More on the News page](https://www.pianometalstudios.com/news)

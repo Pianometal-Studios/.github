@@ -57,7 +57,7 @@ The Swift package every Pianometal app is built on: protocols for naming and sho
 
 ---
 
-<sub>© 2026 Pianometal Studios, LLC</sub>
+<sub>© 2027 Pianometal Studios, LLC</sub>
 
 <sub>Game Guide for Dark Souls III. This is an unofficial app and is not affiliated with FROMSOFT or Bandai Namco Entertainment in any way.</sub>
 
